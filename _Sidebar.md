@@ -1,4 +1,5 @@
 * [Overview](https://github.com/NASA-Planetary-Science/HiMAT/wiki)
+* [Schedule](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Team-Schedule)
 * PI Groups
   * [Arendt](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Arendt)
   * [Houser](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Houser)
