@@ -3,6 +3,7 @@
 * Sub-groups
   * [Land Surface Modeling](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Land-Surface-Modeling)
   * [Meteorological Conditions](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Meteorological-Conditions)
+  * [Satellite](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Satellite)
 * PI Groups
   * [Arendt](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Arendt)
   * [Houser](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Houser)
