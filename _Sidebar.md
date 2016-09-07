@@ -1,6 +1,7 @@
 * [Overview](https://github.com/NASA-Planetary-Science/HiMAT/wiki)
 * [Upcoming meetings](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Upcoming-meetings)
 * Sub-groups
+  * [Land Surface Modeling](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Land-Surface-Modeling)
   * [Meteorological Conditions](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Meteorological-Conditions)
 * PI Groups
   * [Arendt](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Arendt)
