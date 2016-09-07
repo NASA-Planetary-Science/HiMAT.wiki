@@ -1,4 +1,3 @@
- use may subject you to disciplinary action and criminal prosecution.
 * [Overview](https://github.com/NASA-Planetary-Science/HiMAT/wiki)
 * PI Groups
   * [Arendt](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Arendt)
