@@ -1,5 +1,5 @@
 [[home]]
-
+<img src = "https://github.com/NASA-Planetary-Science/HiMAT/img/HiMAT-Meteo.png" width="150" align = "left">
 ## Summary
 
 Meteorological conditions are required as forcing fields for nearly all land surface processes to be simulated in GMELT. At present, there is considerable uncertainty in historical climate conditions of the HMA due to a number of factors: the lack of in situ observations, especially at high elevations, that can be assimilated into climate reanalysis products; the uncertainty in available weather station observations due to challenges in measuring solid precipitation; the complexity of the climate system in the region due to steep topography and associated orographic effects, and challenges in predicting the Asian monsoon season; the interference of anthropogenic factors such as black carbon and aerosols which are poorly measured and have unknown impacts on the climate system; and the sparseness of some available satellite observations, in part due to the cloudiness of the region.
