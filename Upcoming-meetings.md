@@ -1,0 +1,6 @@
+# HiMAT
+
+# Other meetings/workshops
+
+* [International conference on biodiversity](http://www.icbcl17.org), climate change assessment and impacts on livelihood will be held 10-12 January 2017 at Kathmandu, Nepal.  
+* [International Conference](http://www.tacsas.org) on Technological Advances in Climate-Smart Agriculture and Sustainability will be held on 16-18 January 2017 at Nanded, India.  
