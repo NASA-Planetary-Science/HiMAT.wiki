@@ -1,6 +1,8 @@
 * [Overview](https://github.com/NASA-Planetary-Science/HiMAT/wiki)
 * [Upcoming meetings](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Upcoming-meetings)
 * Sub-groups
+  * [Cryosphere](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Cryosphere)
+  * [Impacts](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Impacts)
   * [Land Surface Modeling](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Land-Surface-Modeling)
   * [Meteorological Conditions](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Meteorological-Conditions)
   * [Satellite Observations](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Satellite-Observations)
