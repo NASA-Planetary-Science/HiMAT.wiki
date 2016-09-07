@@ -1,5 +1,7 @@
 * [Overview](https://github.com/NASA-Planetary-Science/HiMAT/wiki)
 * [Upcoming meetings](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Upcoming-meetings)
+* Sub-groups
+  * [Meteorological Conditions](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Meteorological-Conditions)
 * PI Groups
   * [Arendt](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Arendt)
   * [Houser](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Houser)
@@ -13,5 +15,3 @@
   * [Painter](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Painter)
   * [Rupper](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Rupper)
   * [Velicogna](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Velicogna)
-* Sub-groups
-  * [Meteorological Conditions](https://github.com/NASA-Planetary-Science/HiMAT/wiki/Meteorological-Conditions)
