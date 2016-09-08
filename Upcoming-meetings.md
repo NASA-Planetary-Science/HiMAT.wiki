@@ -1,6 +1,10 @@
 # HiMAT Meetings
 
-* The first HiMAT in-person meeting will take place November 29 to December 1 at NASA Goddard Space Flight Center. Detailed schedule to follow.
+## The first HiMAT in-person meeting will take place November 29 to December 1 at NASA Goddard Space Flight Center
+
+* [getting to GSFC](http://www.nasa.gov/centers/goddard/visitor/directions/index.html)
+* [B30](http://www.wmata.com/bus/timetables/md/b30.pdf) bus from BWI to Greenbelt
+* [Green Line](http://www.wmata.com/pdfs/pocket_guides/english.pdf) metro from DCA to Greenbelt
 
 # Other meetings/workshops
 
