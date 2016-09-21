@@ -4,7 +4,8 @@
 
 ### Hotel
 
-* [Holiday Inn Greenbelt](http://www.higreenbelt.com/). 7200 Hanover Dr., Greenbelt, MD 20770. Ph 301-982-7000. Complimentary shuttle to NASA available upon request.
+* [Greenbelt Marriott](http://www.marriott.com/hotels/travel/wasgb-greenbelt-marriott/). 6400 Ivy Lane
+Greenbelt, MD  20770. Ph: 301-441-3700. Complimentary shuttle to NASA available upon request - schedule with front desk.
 
 ### Transportation
 
