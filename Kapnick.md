@@ -1,4 +1,4 @@
-# Project Summary
+# Quantifying the Role of Dust on Precipitation, Snow, and Runoff in High Mountain Asia
 [[home]]
 
 High Mountain Asia (HMA) is also known as the “Third Pole” due to it possessing the highest concentration of ice and snow outside of the Polar Regions.  Under climate forcing, the timing and amount of snowfall over the region will be altered, which can change the regional water budget irrespective of changes in glacier and snowmelt runoff caused by warming temperatures. Complicating matters, snow and ice in the region is not pure; dust deposition in HMA can alter the surface albedo and influence cryosphere melt dynamics and feed back on broader circulation.
