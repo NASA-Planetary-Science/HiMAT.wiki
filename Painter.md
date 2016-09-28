@@ -1,4 +1,4 @@
-# Project Summary
+# Understanding and forecasting changes in High Mountain Asia Snow Hydrology via a Novel Bayesian Reanalysis and Modeling Approach
 [[home]]
 
 Snow and ice of High Mountain Asia provide critical freshwater supply to over a billion people and provide climate influence through higher albedo and lower thermal conductivity. High Mountain Asia holds the greatest amount of ice outside of Earth’s polar region and as such has great potential to contribute to sea level rise. Snow cover and glaciers have been in general negative trend across the Anthropocene, yet there are large uncertainties in the scale of that retreat, the magnitude of the resulting contribution to sea-level rise, and in particular the causes.
