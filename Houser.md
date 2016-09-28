@@ -1,4 +1,4 @@
-# Project Summary
+# HMA-LDAS: Hyper-Resolution High Mountain Asia - Land Data Assimilation System
 [[home]]
 
 The overall goal of this project is to study surface flux, snow/ice storage, and water balance changes in HMA and investigate the causality of these changes at the regional to local scale. To this end, we propose to develop a hyper-resolution 1km High Mountain Area (HMA)-Land Data Assimilation System (LDAS) 1980-current terrestrial reanalysis using the Community Land Model and the Community Ice System Model, forced by physically downscaled surface meteorology, parameterized by remotely sensed topography and vegetation, and constrained by remotely sensed snow, temperature, and snow/ice observations. The 4.3 million km2 HMA-LDAS will be a critical component of the Glacial Melt Toolbox (GMELT) and will help to address earth science questions concerning causality of HMA water balance change across scales.
