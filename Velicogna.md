@@ -1,4 +1,4 @@
-# Project Summary
+# Contribution of High Mountain Asia glacier changes to river basin hydrology using GRACE gravity and other data
 [[home]]
 
 Access to freshwater is becoming increasingly important as world populations grow. In many regions, and especially High Mountain Asia, glaciers are a significant component of the freshwater resources, particularly in the dry summer months. Glaciers are very sensitive to climate perturbations and are substantially affected by climate change, with large socio-economic and ecological impacts. Our understanding of the contribution of glacier runoff to specific watersheds, and of the projections for glacier runoff in a warming climate, are critical, in the high mountains of Asia (HMA) to inform decisions, management and policy development.
